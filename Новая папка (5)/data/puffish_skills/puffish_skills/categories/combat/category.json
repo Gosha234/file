@@ -1,0 +1,12 @@
+{
+	"unlocked_by_default": true,
+	"spent_points_limit": 75,
+	"title": "SkillsTree",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "born_in_chaos_v1:lord_pumpkinheads_hat_helmet"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/sourcestone.png"
+}

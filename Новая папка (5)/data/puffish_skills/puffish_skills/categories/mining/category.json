@@ -1,0 +1,11 @@
+{
+	"unlocked_by_default": false,
+	"title": "super skills",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "cataclysm:abyssal_sacrifice"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/sourcestone.png"
+}

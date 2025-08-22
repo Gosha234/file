@@ -1,0 +1,16 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "prominent_talents:gui/popup/level_up_normal.png",
+            "ascent": 25, "height": 54,
+            "chars": ["\ue61d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "prominent_talents:gui/popup/level_up_talent.png",
+            "ascent": 25, "height": 54,
+            "chars": ["\ue62d"]
+        }
+    ]
+}

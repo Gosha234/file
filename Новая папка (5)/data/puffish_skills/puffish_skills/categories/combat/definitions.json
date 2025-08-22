@@ -1,0 +1,1001 @@
+{
+	"root_health+2": {
+		"title": "+1 Heart",
+		"frame": "challenge",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "health_boost"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "381557a1e6n0sd79"
+		}
+	},
+	"root_resistance+1%": {
+		"title": "Путь воина",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cataclysm:bulwark_of_the_flame"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.resistance",
+					"value": 0.01,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "hmjxv7or0nxnvpuo"
+		}
+	},
+	"root_melee_damage+3%": {
+		"title": "Путь ассасина",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:amethyst_rapier"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.melee_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.attack_speed",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "vghckg9zkve3lygx"
+		}
+	},
+	"root_ranged_damage+3%": {
+		"title": "Путь лучника",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cataclysm:cursed_bow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.ranged_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "hvrvdhfstqx01rhm"
+		}
+	},
+	"health+2": {
+		"title": "+1 Heart",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "health_boost"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "hnyjjk9rjau862de"
+		}
+	},
+	"resistance+1%": {
+		"title": "+1% Resistance",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "resistance"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.resistance",
+					"value": 0.01,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "yel0cnn99oxejeoi"
+		}
+	},
+	"melee_damage+3%": {
+		"title": "+3% Melee Damage",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_sword"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.melee_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "5wqs9yznl3lltpy7"
+		}
+	},
+	"ranged_damage+3%": {
+		"title": "+3% Ranged Damage",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "bow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.ranged_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ntajjj97slzrp8rb"
+		}
+	},
+	"attack_speed+8%": {
+		"title": "+8% Attack Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.attack_speed",
+					"value": 0.08,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ahg30cgx9qvm212d"
+		}
+	},
+	"movement_speed+5%": {
+		"title": "+5% Movement Speed",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "speed"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.movement_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "cccf0fdcvlql2sxz"
+		}
+	},
+	"life_steal+5%": {
+		"title": "+5% Life Steal",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cataclysm:coral_chunk"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ah7rcxwxswi1fs3k"
+		}
+	},
+	"root_magic_damage+3%": {
+		"title": "Путь мага",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:gold_spell_book"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_power",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_resist",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 200,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "wdwve34jff4f31ga"
+		}
+	},
+	"jump+5%": {
+		"title": "+5% Jump",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "jump_boost"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.jump",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "2t7ut2mv14i8k2hf"
+		}
+	},
+	"root_mining_speed+5%": {
+		"title": "путь шахтера",
+		"frame": "challenge",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "diamond_pickaxe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mining_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "lrgxfi6zuy46nnlf"
+		}
+	},
+	"magic_damage+3%": {
+		"title": "+3% Magic Damage",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "instant_damage"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "zl69i49xw6auf5bh"
+		}
+	},
+	"mining_speed+5%": {
+		"title": "+5% Mining Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "iron_pickaxe"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mining_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "uos4m7hzrpt7488z"
+		}
+	},
+	"natural_regeneration+5%": {
+		"title": "+5% Natural Regeneration",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "regeneration"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "0zvcfyl7oyq9wpxe"
+		}
+	},
+	"stealth+5%": {
+		"title": "+5% Stealth",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "invisibility"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "pgdhmm60f09og1si"
+		}
+	},
+	"fall_reduction+5%": {
+		"title": "+5% Fall Reduction",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "feather"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fall_reduction",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "xouv2a5qai785ucp"
+		}
+	},
+	"bow_projectile_speed+5%": {
+		"title": "+5% Bow Projectile Speed",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cataclysm:void_scatter_arrow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "0ls6nb7wrwl4lm2f"
+		}
+	},
+	"root_manaregen": {
+		"title": "+5% Mana Regen",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:amethyst_resonance_charm"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:mana_regen",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "7ryu15c6vqjq2ba7"
+		}
+	},
+	"root_cooldown": {
+		"title": "+5% Cooldown Reduction",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:cooldown_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:cooldown_reduction",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ykbewh3l4a4tol2z"
+		}
+	},
+	"root_maxmana": {
+		"title": "+15 Max Mana",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:mana_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 15,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "jlg37ux81kszeltq"
+		}
+	},
+	"root_casttime": {
+		"title": "+5% Cast Time Reduction",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:cast_time_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:cast_time_reduction",
+					"value": 0.05,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "vymdbbdy910k809j"
+		}
+	},
+	"manaregen2": {
+		"title": "+2% Mana Regen",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:amethyst_resonance_charm"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:mana_regen",
+					"value": 0.02,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "l8y6j1n4pqzud2cj"
+		}
+	},
+	"cooldown2": {
+		"title": "+2% Cooldown Reduction",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:cooldown_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:cooldown_reduction",
+					"value": 0.02,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "aufjljzz7ouzj46q"
+		}
+	},
+	"maxmana25": {
+		"title": "+25 Max Mana",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:mana_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 25,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "s0cq0ao6ps6wfy0t"
+		}
+	},
+	"casttime2": {
+		"title": "+2% Cast Time Reduction",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:cast_time_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:cast_time_reduction",
+					"value": 0.02,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "3hyed6qm1n8iod2g"
+		}
+	},
+	"spellpower1": {
+		"title": "+2% Spell Power",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:electromancer_helmet"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_power",
+					"value": 0.02,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "uz633fmo0yxlu5q3"
+		}
+	},
+	"spellpower3": {
+		"title": "+4% Spell Power",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:electromancer_helmet"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_power",
+					"value": 0.04,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "yxcnpwxzk9aghzth"
+		}
+	},
+	"cooldown10": {
+		"title": "+10% Cooldown Reduction",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:cooldown_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:cooldown_reduction",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "sz2n0miepbpfrts7"
+		}
+	},
+	"casttime10": {
+		"title": "+10% Cast Time Reduction",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:cast_time_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:cast_time_reduction",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "lmm5x8fi4do7s3qv"
+		}
+	},
+	"manaregen10": {
+		"title": "+10% Mana Regen",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:amethyst_resonance_charm"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:mana_regen",
+					"value": 0.1,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "2jpoqo99v5s1gni0"
+		}
+	},
+	"maxmana100": {
+		"title": "+100 Max Mana",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:mana_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 100,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "asywsnsfn3ygvraq"
+		}
+	},
+	"maxmana2": {
+		"title": "+3 Max Mana",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:mana_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 3,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "s0cq0ao6ps6wfy0t"
+		}
+	},
+	"maxmana10": {
+		"title": "+13 Max Mana",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:mana_ring"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 13,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "asywsnsfn3ygvraq"
+		}
+	},
+	"mag": {
+		"title": "mag",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:scroll"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 100,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_power",
+					"value": 0.3,
+					"operation": "addition"
+				}
+			},
+			{
+			    "type": "puffish_skills:command",
+                "data": {
+                    "command": "puffish_skills category unlock @s puffish_skills:mining"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "asywsnsfn3ygvraq"
+		}
+	},
+	"assasin": {
+		"title": "assasin",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "born_in_chaos_v1:intoxicating_dagger"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.attack_speed",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_skills:player.melee_damage",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			},
+			{
+			    "type": "puffish_skills:command",
+                "data": {
+                    "command": "puffish_skills category unlock @s puffish_skills:mining"
+				}
+			}
+
+		],
+		"metadata": {
+			"icon": "asywsnsfn3ygvraq"
+		}
+	},
+	"archer": {
+		"title": "archer",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "alexscaves:dreadbow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			},
+			{
+			    "type": "puffish_skills:command",
+                "data": {
+                    "command": "puffish_skills category unlock @s puffish_skills:mining"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "asywsnsfn3ygvraq"
+		}
+	},
+	"warrior": {
+		"title": "warrior",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "born_in_chaos_v1:darkwarblade"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:command",
+                "data": {
+                    "command": "puffish_skills category unlock @s puffish_skills:mining"
+				}
+			}
+     	],
+		"metadata": {
+			"icon": "asywsnsfn3ygvraq"
+		}
+	}
+}

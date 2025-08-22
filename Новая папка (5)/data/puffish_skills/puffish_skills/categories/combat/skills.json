@@ -1,0 +1,1034 @@
+{
+	"h3nbca73a7ve1e8d": {
+		"definition": "root_magic_damage+3%",
+		"x": 0,
+		"y": -74,
+		"root": true
+	},
+	"erw8cjmm5smj59ze": {
+		"definition": "maxmana100",
+		"x": 0,
+		"y": -148,
+		"root": false
+	},
+	"nl678dmud1xld4l5": {
+		"definition": "health+2",
+		"x": -74,
+		"y": -148,
+		"root": false
+	},
+	"zb3bumfe65vw7xqx": {
+		"definition": "natural_regeneration+5%",
+		"x": 74,
+		"y": -148,
+		"root": false
+	},
+	"c8o09gi4ws28svw9": {
+		"definition": "natural_regeneration+5%",
+		"x": -74,
+		"y": -222,
+		"root": false
+	},
+	"f9qgkp8v688v6qpn": {
+		"definition": "spellpower3",
+		"x": 0,
+		"y": -222,
+		"root": false
+	},
+	"spp8zylx1m7x8bld": {
+		"definition": "maxmana100",
+		"x": 74,
+		"y": -222,
+		"root": false
+	},
+	"6u0q6ddaqv81gr94": {
+		"definition": "health+2",
+		"x": -74,
+		"y": -307.4478398400646,
+		"root": false
+	},
+	"iga3r3xzqlhjuobh": {
+		"definition": "cooldown10",
+		"x": 0,
+		"y": -307.4478398400646,
+		"root": false
+	},
+	"0z70f362a8q70ihm": {
+		"definition": "casttime10",
+		"x": 74,
+		"y": -307.4478398400646,
+		"root": false
+	},
+	"68aby68evrisygqr": {
+		"definition": "ranged_damage+3%",
+		"x": -74,
+		"y": -444,
+		"root": false
+	},
+	"bzf71btk661y7sf1": {
+		"definition": "maxmana10",
+		"x": 0,
+		"y": -444,
+		"root": false
+	},
+	"wlvxjrudmzy3f16w": {
+		"definition": "casttime10",
+		"x": 74,
+		"y": -444,
+		"root": false
+	},
+	"v3nxujoqoey1rnco": {
+		"definition": "maxmana10",
+		"x": -37,
+		"y": -481,
+		"root": false
+	},
+	"9heoh3yls2nrkd96": {
+		"definition": "casttime10",
+		"x": 37,
+		"y": -481,
+		"root": false
+	},
+	"g3h1sg4q0wnnnxph": {
+		"definition": "spellpower3",
+		"x": 37,
+		"y": -555,
+		"root": false
+	},
+	"c8icthvn7i8ns8u5": {
+		"definition": "cooldown10",
+		"x": -37,
+		"y": -555,
+		"root": false
+	},
+	"54hue3n05hoegmco": {
+		"definition": "root_resistance+1%",
+		"x": 74,
+		"y": 0,
+		"root": true
+	},
+	"0tqi1sxr4q7i056j": {
+		"definition": "health+2",
+		"x": 148,
+		"y": -74,
+		"root": false
+	},
+	"8v15yqk6dc3rc95h": {
+		"definition": "resistance+1%",
+		"x": 148,
+		"y": 74,
+		"root": false
+	},
+	"atb961rp074fj6yz": {
+		"definition": "melee_damage+3%",
+		"x": 148,
+		"y": 0,
+		"root": false
+	},
+	"ehm8iqdocqswrhkk": {
+		"definition": "natural_regeneration+5%",
+		"x": 222,
+		"y": 74,
+		"root": false
+	},
+	"1bpyp73knmrxsnot": {
+		"definition": "life_steal+5%",
+		"x": 222,
+		"y": 0,
+		"root": false
+	},
+	"ym44gr1rxwi4z9w1": {
+		"definition": "resistance+1%",
+		"x": 222,
+		"y": -74,
+		"root": false
+	},
+	"cnfrbs94siy65ju2": {
+		"definition": "melee_damage+3%",
+		"x": 296,
+		"y": 0,
+		"root": false
+	},
+	"pol6qkdy5hw5mnyk": {
+		"definition": "stealth+5%",
+		"x": 296,
+		"y": -74,
+		"root": false
+	},
+	"eomax78id2ggvgks": {
+		"definition": "life_steal+5%",
+		"x": 296,
+		"y": 74,
+		"root": false
+	},
+	"6946nv0s216a2oan": {
+		"definition": "health+2",
+		"x": 444,
+		"y": 74,
+		"root": false
+	},
+	"m4l0z5p85ejaqdo3": {
+		"definition": "resistance+1%",
+		"x": 444,
+		"y": -74,
+		"root": false
+	},
+	"xu2uphacei1lzjqq": {
+		"definition": "life_steal+5%",
+		"x": 444,
+		"y": 0,
+		"root": false
+	},
+	"jtyp8p1gmu89pbn1": {
+		"definition": "resistance+1%",
+		"x": 481,
+		"y": -37,
+		"root": false
+	},
+	"tyah48jpmkmjhfdp": {
+		"definition": "resistance+1%",
+		"x": 481,
+		"y": 37,
+		"root": false
+	},
+	"7ignagpxiys7k77g": {
+		"definition": "resistance+1%",
+		"x": 555,
+		"y": 37,
+		"root": false
+	},
+	"tnvfkp43mfka4c8j": {
+		"definition": "resistance+1%",
+		"x": 555,
+		"y": -37,
+		"root": false
+	},
+	"uhpyr8ybr0fobnkc": {
+		"definition": "warrior",
+		"x": 592,
+		"y": 0,
+		"root": false
+	},
+	"w6hfis7x71oq4wpo": {
+		"definition": "ranged_damage+3%",
+		"x": 74,
+		"y": 148,
+		"root": false
+	},
+	"xvo00pu5ix6439za": {
+		"definition": "movement_speed+5%",
+		"x": 0,
+		"y": 148,
+		"root": false
+	},
+	"vqlkc9jonzrysdr2": {
+		"definition": "jump+5%",
+		"x": -74,
+		"y": 148,
+		"root": false
+	},
+	"r941pe2r2dq9v5ek": {
+		"definition": "stealth+5%",
+		"x": 74,
+		"y": 222,
+		"root": false
+	},
+	"8iqaxdpacyw9z0zn": {
+		"definition": "ranged_damage+3%",
+		"x": 0,
+		"y": 222,
+		"root": false
+	},
+	"0ciy0i79l2ddw9xi": {
+		"definition": "stealth+5%",
+		"x": -74,
+		"y": 222,
+		"root": false
+	},
+	"3yr1ha2wxmqv33ae": {
+		"definition": "life_steal+5%",
+		"x": 0,
+		"y": 296,
+		"root": false
+	},
+	"i06uh2cpe05pi8r3": {
+		"definition": "ranged_damage+3%",
+		"x": 74,
+		"y": 296,
+		"root": false
+	},
+	"pm5zbwivppvn97xc": {
+		"definition": "movement_speed+5%",
+		"x": -74,
+		"y": 296,
+		"root": false
+	},
+	"jhtr4wm65vajzxy6": {
+		"definition": "stealth+5%",
+		"x": 0,
+		"y": 444,
+		"root": false
+	},
+	"rj9zf0czcezvz1bu": {
+		"definition": "fall_reduction+5%",
+		"x": 74,
+		"y": 444,
+		"root": false
+	},
+	"c4d1kw5a3vwda4zz": {
+		"definition": "movement_speed+5%",
+		"x": -74,
+		"y": 444,
+		"root": false
+	},
+	"ga3qfrsun8udkfim": {
+		"definition": "stealth+5%",
+		"x": -37,
+		"y": 481,
+		"root": false
+	},
+	"prs1is9ylldosoou": {
+		"definition": "ranged_damage+3%",
+		"x": 37,
+		"y": 481,
+		"root": false
+	},
+	"r9y27tqw5r9tzm21": {
+		"definition": "ranged_damage+3%",
+		"x": 37,
+		"y": 555,
+		"root": false
+	},
+	"90osymsammyotuw0": {
+		"definition": "archer",
+		"x": 0,
+		"y": 592,
+		"root": false
+	},
+	"9q7xb415ejfcn7di": {
+		"definition": "stealth+5%",
+		"x": -37,
+		"y": 555,
+		"root": false
+	},
+	"wzlrd811p6b41m3m": {
+		"definition": "movement_speed+5%",
+		"x": -148,
+		"y": -74,
+		"root": false
+	},
+	"w17r2nc960kw9ylu": {
+		"definition": "melee_damage+3%",
+		"x": -148,
+		"y": 74,
+		"root": false
+	},
+	"qvbhc32hgpszzupc": {
+		"definition": "melee_damage+3%",
+		"x": -222,
+		"y": -74,
+		"root": false
+	},
+	"5b1gx2724p9q4l9m": {
+		"definition": "life_steal+5%",
+		"x": -222,
+		"y": 0,
+		"root": false
+	},
+	"kjrzipinfh5pt0mv": {
+		"definition": "movement_speed+5%",
+		"x": -222,
+		"y": 74,
+		"root": false
+	},
+	"jm7ra18mwqql3yom": {
+		"definition": "stealth+5%",
+		"x": -296,
+		"y": 74,
+		"root": false
+	},
+	"gzc89a86507vdwxx": {
+		"definition": "melee_damage+3%",
+		"x": -296,
+		"y": -74,
+		"root": false
+	},
+	"zhodvyjs1r7i2fqg": {
+		"definition": "fall_reduction+5%",
+		"x": -444,
+		"y": 0,
+		"root": false
+	},
+	"9lvwv1ydl2ij4mub": {
+		"definition": "health+2",
+		"x": -444,
+		"y": 74,
+		"root": false
+	},
+	"gw0oz4pxmqffbg87": {
+		"definition": "movement_speed+5%",
+		"x": -370,
+		"y": 0,
+		"root": false
+	},
+	"r2u0tqh7pp4giqgq": {
+		"definition": "life_steal+5%",
+		"x": -370,
+		"y": -74,
+		"root": false
+	},
+	"erxq0wue6prxc64c": {
+		"definition": "life_steal+5%",
+		"x": -370,
+		"y": 74,
+		"root": false
+	},
+	"rmphrndwtmruzty2": {
+		"definition": "stealth+5%",
+		"x": 370,
+		"y": -74,
+		"root": false
+	},
+	"kqq9l2158i1pnmjh": {
+		"definition": "melee_damage+3%",
+		"x": 370,
+		"y": 74,
+		"root": false
+	},
+	"l35xn1uj4sselx3i": {
+		"definition": "movement_speed+5%",
+		"x": 370,
+		"y": 0,
+		"root": false
+	},
+	"q3g3i35hqiku1oe9": {
+		"definition": "maxmana100",
+		"x": -74,
+		"y": -370,
+		"root": false
+	},
+	"gt3oxuhl4xr8nqw7": {
+		"definition": "natural_regeneration+5%",
+		"x": 0,
+		"y": -370,
+		"root": false
+	},
+	"me9mnh6zp4zaz9m4": {
+		"definition": "maxmana10",
+		"x": 74,
+		"y": -370,
+		"root": false
+	},
+	"b3p0jg11vyp2plt5": {
+		"definition": "life_steal+5%",
+		"x": 0,
+		"y": 370,
+		"root": false
+	},
+	"pz3u1f5c8ou8fqlc": {
+		"definition": "resistance+1%",
+		"x": 74,
+		"y": 370,
+		"root": false
+	},
+	"m7g8hmonya2bjigz": {
+		"definition": "movement_speed+5%",
+		"x": -407,
+		"y": -148,
+		"root": false
+	},
+	"raime4re5v7npem2": {
+		"definition": "stealth+5%",
+		"x": -259,
+		"y": -148,
+		"root": false
+	},
+	"wfaa8q1ngnvh59mi": {
+		"definition": "spellpower3",
+		"x": -148,
+		"y": -185,
+		"root": false
+	},
+	"pynefmywd41c2a62": {
+		"definition": "life_steal+5%",
+		"x": -148,
+		"y": -259,
+		"root": false
+	},
+	"i8dp73qz1f2cqs85": {
+		"definition": "magic_damage+3%",
+		"x": -148,
+		"y": -333,
+		"root": false
+	},
+	"98y5kwma9f8v3713": {
+		"definition": "life_steal+5%",
+		"x": -148,
+		"y": -407,
+		"root": false
+	},
+	"qrbea5zfam2qlr2z": {
+		"definition": "life_steal+5%",
+		"x": -111,
+		"y": -481,
+		"root": false
+	},
+	"tk4u1nj5t4hi4ze1": {
+		"definition": "stealth+5%",
+		"x": -481,
+		"y": -111,
+		"root": false
+	},
+	"stkqlbbm34t0furd": {
+		"definition": "stealth+5%",
+		"x": -444,
+		"y": -185,
+		"root": false
+	},
+	"ak69liqgcjp978jv": {
+		"definition": "movement_speed+5%",
+		"x": -370,
+		"y": -222,
+		"root": false
+	},
+	"988czinas4ptqjqt": {
+		"definition": "movement_speed+5%",
+		"x": -222,
+		"y": -222,
+		"root": false
+	},
+	"9uqbq2d22jz16l9o": {
+		"definition": "natural_regeneration+5%",
+		"x": -222,
+		"y": -296,
+		"root": false
+	},
+	"sggnbtpcmtg2sdka": {
+		"definition": "life_steal+5%",
+		"x": -222,
+		"y": -370,
+		"root": false
+	},
+	"rcyds8cqdmc3eefm": {
+		"definition": "maxmana100",
+		"x": -185,
+		"y": -444,
+		"root": false
+	},
+	"shetf4pcdcl2rnex": {
+		"definition": "spellpower3",
+		"x": -296,
+		"y": -333,
+		"root": false
+	},
+	"j8rfnmm35pfdsd5k": {
+		"definition": "stealth+5%",
+		"x": -333,
+		"y": -296,
+		"root": false
+	},
+	"lkb5gjj5f6weqa0t": {
+		"definition": "casttime10",
+		"x": -370,
+		"y": -370,
+		"root": false
+	},
+	"m6njrck6cbzs5yz8": {
+		"definition": "movement_speed+5%",
+		"x": -296,
+		"y": -407,
+		"root": false
+	},
+	"u58xarnms29wazdl": {
+		"definition": "melee_damage+3%",
+		"x": -481,
+		"y": 111,
+		"root": false
+	},
+	"05j3d4mvp1rr0w66": {
+		"definition": "melee_damage+3%",
+		"x": -407,
+		"y": 148,
+		"root": false
+	},
+	"t7jtg72ggr18fnam": {
+		"definition": "movement_speed+5%",
+		"x": -444,
+		"y": 185,
+		"root": false
+	},
+	"dom1oiik5d67ryk8": {
+		"definition": "ranged_damage+3%",
+		"x": -259,
+		"y": 148,
+		"root": false
+	},
+	"dmzv3wgoz6e8zt3e": {
+		"definition": "root_health+2",
+		"x": -185,
+		"y": 148,
+		"root": false
+	},
+	"uwm0do06tsmbfou6": {
+		"definition": "ranged_damage+3%",
+		"x": -148,
+		"y": 259,
+		"root": false
+	},
+	"u7mgbzkws2sro0w5": {
+		"definition": "movement_speed+5%",
+		"x": -148,
+		"y": 333,
+		"root": false
+	},
+	"7bsde5x1qoo34hdf": {
+		"definition": "movement_speed+5%",
+		"x": -148,
+		"y": 407,
+		"root": false
+	},
+	"lg2jiydcu8hdd945": {
+		"definition": "movement_speed+5%",
+		"x": -222,
+		"y": 222,
+		"root": false
+	},
+	"6d9fkguhbb0hhnml": {
+		"definition": "life_steal+5%",
+		"x": -222,
+		"y": 370,
+		"root": false
+	},
+	"nuh63g04h5die3qt": {
+		"definition": "ranged_damage+3%",
+		"x": -296,
+		"y": 222,
+		"root": false
+	},
+	"twg6leiehqukhwqp": {
+		"definition": "melee_damage+3%",
+		"x": -370,
+		"y": 222,
+		"root": false
+	},
+	"jknf5jlq0etufjqb": {
+		"definition": "root_health+2",
+		"x": -333,
+		"y": 296,
+		"root": false
+	},
+	"hhzomwqrk76m7mb0": {
+		"definition": "movement_speed+5%",
+		"x": -296,
+		"y": 333,
+		"root": false
+	},
+	"vze3i12arx2931mx": {
+		"definition": "ranged_damage+3%",
+		"x": -370,
+		"y": 370,
+		"root": false
+	},
+	"zzbmx3p452h7w1ui": {
+		"definition": "melee_damage+3%",
+		"x": -296,
+		"y": 407,
+		"root": false
+	},
+	"8n2nwz64s9jnog6b": {
+		"definition": "movement_speed+5%",
+		"x": -111,
+		"y": 481,
+		"root": false
+	},
+	"z82129abpufs3m9j": {
+		"definition": "spellpower3",
+		"x": 148,
+		"y": -407,
+		"root": false
+	},
+	"0avq39b6gdn726hz": {
+		"definition": "life_steal+5%",
+		"x": 148,
+		"y": -333,
+		"root": false
+	},
+	"godwq1ukprbu92xe": {
+		"definition": "melee_damage+3%",
+		"x": 148,
+		"y": -259,
+		"root": false
+	},
+	"3rlrka4v9123fz4o": {
+		"definition": "spellpower3",
+		"x": 148,
+		"y": -185,
+		"root": false
+	},
+	"64ked41dhd4qwmr5": {
+		"definition": "melee_damage+3%",
+		"x": 185,
+		"y": -148,
+		"root": false
+	},
+	"qvnsnsayojgtalda": {
+		"definition": "resistance+1%",
+		"x": 259,
+		"y": -148,
+		"root": false
+	},
+	"4ub34r17fzcaw93c": {
+		"definition": "melee_damage+3%",
+		"x": 333,
+		"y": -148,
+		"root": false
+	},
+	"n6ioaa3tssemkyyz": {
+		"definition": "spellpower3",
+		"x": 407,
+		"y": -148,
+		"root": false
+	},
+	"k7gqjteejtkcvcn0": {
+		"definition": "life_steal+5%",
+		"x": 481,
+		"y": -111,
+		"root": false
+	},
+	"n4tzu5jqowhyj1ij": {
+		"definition": "magic_damage+3%",
+		"x": 111,
+		"y": -481,
+		"root": false
+	},
+	"go87e5ctx68u9mzr": {
+		"definition": "resistance+1%",
+		"x": 222,
+		"y": -222,
+		"root": false
+	},
+	"4ezxnukof2zvsfr6": {
+		"definition": "casttime10",
+		"x": 222,
+		"y": -296,
+		"root": false
+	},
+	"8djez5vxhpw0tlp7": {
+		"definition": "resistance+1%",
+		"x": 222,
+		"y": -370,
+		"root": false
+	},
+	"169vs48tpq9uoxph": {
+		"definition": "spellpower3",
+		"x": 296,
+		"y": -222,
+		"root": false
+	},
+	"tuckqjspz0iwyyns": {
+		"definition": "resistance+1%",
+		"x": 370,
+		"y": -222,
+		"root": false
+	},
+	"eiyrzc4eh3n0ku1e": {
+		"definition": "melee_damage+3%",
+		"x": 296,
+		"y": -333,
+		"root": false
+	},
+	"0xr213d19aka24xs": {
+		"definition": "melee_damage+3%",
+		"x": 333,
+		"y": -296,
+		"root": false
+	},
+	"wp9qpya4ni4ydvyz": {
+		"definition": "maxmana100",
+		"x": 296,
+		"y": -407,
+		"root": false
+	},
+	"xkzdz04fxiw9ab52": {
+		"definition": "life_steal+5%",
+		"x": 370,
+		"y": -370,
+		"root": false
+	},
+	"u1j0x7ocpzg6nitz": {
+		"definition": "spellpower3",
+		"x": 407,
+		"y": -296,
+		"root": false
+	},
+	"24y7nfht31nm1t8o": {
+		"definition": "melee_damage+3%",
+		"x": 444,
+		"y": -185,
+		"root": false
+	},
+	"c8e6m6thb2bphkh3": {
+		"definition": "resistance+1%",
+		"x": 185,
+		"y": -444,
+		"root": false
+	},
+	"mp6tgi9n6u2zz55r": {
+		"definition": "life_steal+5%",
+		"x": 185,
+		"y": 148,
+		"root": false
+	},
+	"2lejj2jreuunpv1v": {
+		"definition": "ranged_damage+3%",
+		"x": 259,
+		"y": 148,
+		"root": false
+	},
+	"7fgldi3b5tp76dbq": {
+		"definition": "resistance+1%",
+		"x": 333,
+		"y": 148,
+		"root": false
+	},
+	"bkxgtvv5j8x4c4w7": {
+		"definition": "life_steal+5%",
+		"x": 407,
+		"y": 148,
+		"root": false
+	},
+	"rde05oq650w7emua": {
+		"definition": "melee_damage+3%",
+		"x": 148,
+		"y": 185,
+		"root": false
+	},
+	"80i6aihs6u6v5ubc": {
+		"definition": "resistance+1%",
+		"x": 148,
+		"y": 259,
+		"root": false
+	},
+	"1tsioxe29q35jypk": {
+		"definition": "melee_damage+3%",
+		"x": 148,
+		"y": 333,
+		"root": false
+	},
+	"jct5f3dnq5zi84tu": {
+		"definition": "resistance+1%",
+		"x": 148,
+		"y": 407,
+		"root": false
+	},
+	"woirtiolnxm0r19d": {
+		"definition": "life_steal+5%",
+		"x": 222,
+		"y": 370,
+		"root": false
+	},
+	"v07lcu0d6lmh0qgq": {
+		"definition": "stealth+5%",
+		"x": 222,
+		"y": 296,
+		"root": false
+	},
+	"6imrg2ks09mc9n47": {
+		"definition": "resistance+1%",
+		"x": 222,
+		"y": 222,
+		"root": false
+	},
+	"4pwh6mpfckxdbl10": {
+		"definition": "melee_damage+3%",
+		"x": 296,
+		"y": 222,
+		"root": false
+	},
+	"d4979mn1lf3bvody": {
+		"definition": "stealth+5%",
+		"x": 370,
+		"y": 222,
+		"root": false
+	},
+	"1tjxat66jx6yzq2v": {
+		"definition": "resistance+1%",
+		"x": 333,
+		"y": 296,
+		"root": false
+	},
+	"bs062wvukmnbv1rk": {
+		"definition": "bow_projectile_speed+5%",
+		"x": 296,
+		"y": 333,
+		"root": false
+	},
+	"rh74ptngv5k59qaf": {
+		"definition": "ranged_damage+3%",
+		"x": 370,
+		"y": 370,
+		"root": false
+	},
+	"a3no7k50yecn37gg": {
+		"definition": "melee_damage+3%",
+		"x": 296,
+		"y": 407,
+		"root": false
+	},
+	"zlnjj4xixhntyxgu": {
+		"definition": "bow_projectile_speed+5%",
+		"x": 407,
+		"y": 296,
+		"root": false
+	},
+	"xtq10l2zvgk2kpfs": {
+		"definition": "melee_damage+3%",
+		"x": 481,
+		"y": 111,
+		"root": false
+	},
+	"92w0jnayii7ugy5z": {
+		"definition": "melee_damage+3%",
+		"x": 111,
+		"y": 481,
+		"root": false
+	},
+	"yv8njg0mu9ksaxee": {
+		"definition": "ranged_damage+3%",
+		"x": 185,
+		"y": 444,
+		"root": false
+	},
+	"icnz8po6v4cxcy1w": {
+		"definition": "ranged_damage+3%",
+		"x": 444,
+		"y": 185,
+		"root": false
+	},
+	"vzygy3wir8w78m5h": {
+		"definition": "root_melee_damage+3%",
+		"x": -74,
+		"y": 0,
+		"root": true
+	},
+	"ga3rmfieg44kf2h7": {
+		"definition": "root_ranged_damage+3%",
+		"x": 0,
+		"y": 74,
+		"root": true
+	},
+	"dqsd98l8ogir51gt": {
+		"definition": "attack_speed+8%",
+		"x": -333,
+		"y": 148,
+		"root": false
+	},
+	"arox7eg98q06syne": {
+		"definition": "attack_speed+8%",
+		"x": -185,
+		"y": 444,
+		"root": false
+	},
+	"22zzdbrw3n5jnaa3": {
+		"definition": "attack_speed+8%",
+		"x": -407,
+		"y": 296,
+		"root": false
+	},
+	"jdtgyy191gfsya0h": {
+		"definition": "attack_speed+8%",
+		"x": -148,
+		"y": 185,
+		"root": false
+	},
+	"jn7r6kc6hrfnrxd7": {
+		"definition": "attack_speed+8%",
+		"x": -222,
+		"y": 296,
+		"root": false
+	},
+	"pwo3numv5mkrt61b": {
+		"definition": "attack_speed+8%",
+		"x": -296,
+		"y": 0,
+		"root": false
+	},
+	"yj49u9ottsmg6f41": {
+		"definition": "attack_speed+8%",
+		"x": -148,
+		"y": 0,
+		"root": false
+	},
+	"na1qrcx4f3kiubwe": {
+		"definition": "attack_speed+8%",
+		"x": -444,
+		"y": -74,
+		"root": false
+	},
+	"g3dh8gmw5gc8jw28": {
+		"definition": "attack_speed+8%",
+		"x": -481,
+		"y": -37,
+		"root": false
+	},
+	"6k8jrk39xtydykhe": {
+		"definition": "attack_speed+8%",
+		"x": -481,
+		"y": 37,
+		"root": false
+	},
+	"ccj1a5wemuoa4n7j": {
+		"definition": "attack_speed+8%",
+		"x": -555,
+		"y": -37,
+		"root": false
+	},
+	"1idzebo945gtsi2n": {
+		"definition": "attack_speed+8%",
+		"x": -555,
+		"y": 37,
+		"root": false
+	},
+	"sibowmemsn745v6t": {
+		"definition": "assasin",
+		"x": -592,
+		"y": 0,
+		"root": false
+	},
+	"vxswed59fbs4xtn4": {
+		"definition": "attack_speed+8%",
+		"x": -185,
+		"y": -148,
+		"root": false
+	},
+	"6knfftwi048pmuba": {
+		"definition": "maxmana100",
+		"x": -333,
+		"y": -148,
+		"root": false
+	},
+	"03lm3sps55jqx0ip": {
+		"definition": "spellpower3",
+		"x": -296,
+		"y": -222,
+		"root": false
+	},
+	"3vakt93ooo0buraf": {
+		"definition": "casttime10",
+		"x": -407,
+		"y": -296,
+		"root": false
+	},
+	"9yllcdpgcubwjk9i": {
+		"definition": "mag",
+		"x": 0,
+		"y": -592,
+		"root": false
+	},
+	"pfpuq74eougstsqy": {
+		"definition": "ranged_damage+3%",
+		"x": -74,
+		"y": 370,
+		"root": false
+	}
+}

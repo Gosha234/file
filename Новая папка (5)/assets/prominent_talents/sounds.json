@@ -1,0 +1,11 @@
+{
+    "effect.level_up": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "prominent_talents:effect/level_up",
+          "stream": true
+        }
+      ]
+    }
+}

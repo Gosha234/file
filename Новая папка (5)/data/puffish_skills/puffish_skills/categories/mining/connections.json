@@ -1,0 +1,30 @@
+{
+	"exclusive": {
+		"bidirectional": [
+			[
+				"5oe0aoidaxazoiap",
+				"zsrskifj3dltno9m"
+			],
+			[
+				"rehan65llpcq9ic4",
+				"xh1qi59g9i0zl9c2"
+			],
+			[
+				"xh1qi59g9i0zl9c2",
+				"5oe0aoidaxazoiap"
+			],
+			[
+				"5oe0aoidaxazoiap",
+				"rehan65llpcq9ic4"
+			],
+			[
+				"rehan65llpcq9ic4",
+				"zsrskifj3dltno9m"
+			],
+			[
+				"zsrskifj3dltno9m",
+				"xh1qi59g9i0zl9c2"
+			]
+		]
+	}
+}

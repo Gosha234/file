@@ -1,0 +1,190 @@
+{
+	"1": {
+		"title": "тепло деда",
+		"frame": "challenge",
+		"cost": "10",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:gold_spell_book"
+			}
+		},
+		"description": "для прокачки нужно 10 очков.",
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_power",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_resist",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:max_mana",
+					"value": 700,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "2zbq0sx0mjgg20xx"
+		}
+	},
+	"2": {
+		"title": "скрытый пердеж",
+		"frame": "challenge",
+		"cost": "10",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "irons_spellbooks:amethyst_rapier"
+			}
+		},
+		"description": "для прокачки нужно 10 очков.",
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.attack_speed",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.movement_speed",
+					"value": 0.4,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "ngde7k12k0tlvja3"
+		}
+	},
+	"3": {
+		"title": "славянский обстрел спермой",
+		"frame": "challenge",
+		"cost": "10",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cataclysm:cursed_bow"
+			}
+		},
+		"description": "для прокачки нужно 10 очков.",
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.4,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.movement_speed",
+					"value": 0.3,
+					"operation": "multiply_total"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "3spgme8a8mzd0xzy"
+		}
+	},
+	"4": {
+		"title": "гойдаслав",
+		"frame": "challenge",
+		"cost": "10",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "cataclysm:bulwark_of_the_flame"
+			}
+		},
+		"description": "для прокачки нужно 10 очков.",
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.4,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "irons_spellbooks:spell_resist",
+					"value": 0.4,
+					"operation": "multiply_total"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.knockback_resistance",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			}
+		],
+		"metadata": {
+			"icon": "zpmz9iligci72p4y"
+		}
+	}
+}
